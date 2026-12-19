@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Independent educational information and general troubleshooting guidance for users of entertainment and learning apps. Not official customer support.">
+  <meta name="robots" content="index,follow">
+  <title>App Help Desk | Independent Information & Help Guides</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090e1b;--panel:#111a2b;--panel2:#17243a;--text:#f4f7ff;--muted:#b7c3d8;--line:#2b3b55;--accent:#7ce6c8;--accent2:#c5fff0;--max:1120px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    a{color:var(--accent)}
+    a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:4px}
+    .container{width:min(var(--max),calc(100% - 36px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(9,14,27,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:900;line-height:1.2;letter-spacing:.04em;text-decoration:none;color:var(--text)}
+    .brand span{color:var(--accent)}
+    nav{display:flex;flex-wrap:wrap;gap:15px}
+    nav a,.footer-links a{color:var(--muted);text-decoration:none;font-size:.91rem}
+    nav a:hover,.footer-links a:hover{color:var(--accent)}
+    .hero{padding:78px 0 62px;background:radial-gradient(ellipse at 82% 8%,#1b4a4a 0,transparent 40%),linear-gradient(145deg,#111d32,#090e1b 70%)}
+    .eyebrow,.tag{color:var(--accent);font-size:.76rem;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+    h1{max-width:850px;margin:12px 0 18px;font-size:clamp(2.3rem,6vw,4.5rem);line-height:1.06;letter-spacing:-.045em}
+    h2{font-size:clamp(1.7rem,4vw,2.35rem);line-height:1.2;margin:0 0 12px}
+    h3{font-size:1.16rem;line-height:1.35;margin:0 0 9px}
+    p{margin:0 0 14px}
+    .lead{max-width:780px;color:var(--muted);font-size:1.12rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin:27px 0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 19px;border-radius:11px;background:var(--accent);color:#09231d;text-decoration:none;font-weight:850;border:1px solid var(--accent)}
+    .btn.alt{background:transparent;color:var(--text);border-color:#65758e}
+    .notice{max-width:900px;padding:17px 19px;border:1px solid #496d70;border-radius:13px;background:#102629;color:#ddfff5}
+    section{padding:62px 0;border-bottom:1px solid rgba(43,59,85,.55)}
+    .intro{max-width:790px;color:var(--muted);margin-bottom:27px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+    .card{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+    .card p,.muted{color:var(--muted)}
+    .card p:last-child{margin-bottom:0}
+    .tag{display:block;margin-bottom:9px;font-size:.7rem}
+    .steps{counter-reset:n}
+    .step{position:relative;padding-left:48px;margin:18px 0;min-height:36px}
+    .step:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--panel2);color:var(--accent);font-weight:900}
+    .step p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+    .callout{border-left:4px solid var(--accent)}
+    details{padding:17px 19px;margin:11px 0;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+    summary{cursor:pointer;font-weight:800}
+    details p{margin:12px 0 0;color:var(--muted)}
+    .contact{padding:30px;background:linear-gradient(120deg,#17373a,#151e31);border:1px solid var(--line);border-radius:18px}
+    .phone{font-size:1.2rem;font-weight:900;letter-spacing:.02em}
+    .small{font-size:.88rem;color:var(--muted)}
+    .policy{max-width:900px}
+    .policy h3{margin-top:23px}
+    footer{padding:34px 0;color:var(--muted);font-size:.9rem}
+    .footer-links{display:flex;flex-wrap:wrap;gap:17px;margin:14px 0}
+    .updated{font-size:.82rem;color:var(--muted)}
+
+    .brand-lockup{display:flex;align-items:center;gap:12px;min-width:220px;text-decoration:none}
+    .brand-logo{width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid #e8b83d;box-shadow:0 0 18px rgba(68,158,255,.28)}
+    .brand-copy{font-weight:900;line-height:1.15;letter-spacing:.03em;color:var(--text)}
+    .brand-copy span{display:block;color:var(--accent);font-size:.72rem;letter-spacing:.11em;margin-top:5px}
+    .hero-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:30px;align-items:center}
+    .hero-art{width:100%;max-width:420px;justify-self:end;border-radius:22px;border:1px solid #39516e;box-shadow:0 18px 55px rgba(0,0,0,.4)}
+    .section-art{display:block;width:min(100%,260px);height:auto;margin:0 auto 24px;border-radius:20px;border:1px solid var(--line);box-shadow:0 12px 35px rgba(0,0,0,.32)}
+    .contact-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.62fr);gap:25px;align-items:center}
+    .contact-art{width:100%;max-width:310px;justify-self:center;border-radius:18px;border:1px solid #48617d}
+    @media(max-width:720px){.nav{align-items:flex-start;flex-direction:column;padding:15px 0}.hero-layout,.contact-layout{grid-template-columns:1fr}.hero-art{max-width:300px;justify-self:center;margin-top:18px}.brand-logo{width:48px;height:48px}}
+    @media(max-width:720px){.nav{align-items:flex-start;flex-direction:column;padding:15px 0}nav{gap:10px 14px}.hero{padding:54px 0 44px}section{padding:46px 0}.container{width:min(var(--max),calc(100% - 28px))}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand-lockup" href="#home" aria-label="App Help Desk home"><img class="brand-logo" src="images/logo.webp" alt="App Help Desk circular logo"><span class="brand-copy">APP HELP DESK<span>INDEPENDENT INFORMATION SERVICE</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#guides">App Guides</a><a href="#safety">Safety</a><a href="#faq">FAQs</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="container hero-layout">
+      <div class="hero-copy">
+      <div class="eyebrow">Independent educational information</div>
+      <h1>Clear, practical information for everyday app questions.</h1>
+      <p class="lead">Read general guidance about app settings, subscriptions, payment records, account safety and how to find the relevant official support channel for entertainment and learning apps.</p>
+      <div class="actions">
+        <a class="btn" href="#guides">Explore app guides</a>
+        <a class="btn alt" href="tel:7782037122" aria-label="Call Independent Information Service">Call 7782037122</a>
+      </div>
+      <div class="notice"><strong>Important independence notice:</strong> This is an independent information service. It is not owned, operated, sponsored, affiliated with or endorsed by Kuku FM, Kuku TV, Story TV, STAGE, Seekho or their respective owners. Names are used only to identify the apps discussed. This is not their official customer-care service.</div>
+      </div>
+      <img class="hero-art" src="images/hero-support.webp" alt="App Help Desk information and online support illustration" width="620" height="620" fetchpriority="high">
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <img class="section-art" src="images/logo.webp" alt="App Help Desk logo" width="620" height="620" loading="lazy">
+      <h2>About this information service</h2>
+      <p class="intro">Independent Information Service publishes general educational information to help visitors understand common app-related questions and identify appropriate next steps. We do not represent the apps listed on this website.</p>
+      <div class="grid">
+        <article class="card"><span class="tag">Our purpose</span><h3>Make general information easier to understand</h3><p>We explain common topics such as app settings, membership information, payment records and account-safety practices in straightforward language.</p></article>
+        <article class="card"><span class="tag">Our limits</span><h3>No access to app accounts</h3><p>We cannot access, manage, recover or change a visitor's account, process refunds, cancel subscriptions or make decisions for an app provider.</p></article>
+        <article class="card"><span class="tag">Official decisions</span><h3>Use the provider for account-specific help</h3><p>Only the relevant app, bank or payment provider can review account-specific transactions, refunds, billing disputes or account access requests.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="container">
+      <h2>App information and help guides</h2>
+      <p class="intro">The following are general educational checklists, not official instructions. App layouts, features, prices and support procedures can change. Confirm current details in the relevant app or with its official provider.</p>
+      <div class="grid">
+        <article class="card"><span class="tag">Audio & entertainment</span><h3>Kuku FM</h3><p>For membership questions, open the app and look for Profile, Account, Membership or Subscription settings. Review the plan and renewal details shown there. For a charge or refund query, use the app's official help option and your payment provider.</p></article>
+        <article class="card"><span class="tag">Video & stories</span><h3>Kuku TV</h3><p>For sign-in or playback questions, check your internet connection, update the app from its official store and review the account settings. For billing or subscription concerns, refer to the official in-app help channel.</p></article>
+        <article class="card"><span class="tag">Regional entertainment</span><h3>STAGE</h3><p>To understand a membership, review the plan name, validity, renewal terms and payment record displayed by the app or payment provider. Contact the provider through its official support route for account-specific questions.</p></article>
+        <article class="card"><span class="tag">Learning</span><h3>Seekho</h3><p>For learning-access questions, check that you are signed in to the intended account, review your plan status and update the app through its official store. Use the provider's official help channel if access remains unavailable.</p></article>
+        <article class="card"><span class="tag">Stories & short videos</span><h3>Story TV</h3><p>For subscription or payment questions, review the account's plan details and the matching transaction in your bank, UPI or app-store history. Keep transaction references private and share them only with the official provider when required.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <div class="container">
+      <h2>How to use this service</h2>
+      <p class="intro">This website offers general information and helps visitors identify a sensible next step. It does not replace the official support team or payment provider.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="steps">
+            <div class="step"><strong>Identify the app and topic</strong><p>Decide whether your question is about settings, membership, a payment record, sign-in or account safety.</p></div>
+            <div class="step"><strong>Read the relevant general guide</strong><p>Use the information on this page as a starting point and check the latest instructions inside the app.</p></div>
+            <div class="step"><strong>Contact the official provider when needed</strong><p>For refunds, cancellations, billing disputes, account access or personal account information, use the app's verified support channel or your payment provider.</p></div>
+          </div>
+        </article>
+        <article class="card callout" id="safety">
+          <h3>Protect your account and money</h3>
+          <p>Never share an OTP, UPI PIN, password, card CVV, full card details or remote-access permission with anyone claiming to offer app help.</p>
+          <p>Do not send sensitive account or financial information to this website. We cannot log in to, access, modify or recover your app account.</p>
+          <p>If you suspect an unauthorised payment, contact your bank or payment provider promptly through its official app or published contact details.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>Frequently asked questions</h2>
+      <p class="intro">Answers about the scope and limitations of this independent information service.</p>
+      <details><summary>Is this an official customer-care service?</summary><p>No. Independent Information Service is not an official customer-care team, partner, agent or representative of Kuku FM, Kuku TV, Story TV, STAGE or Seekho.</p></details>
+      <details><summary>Can this service cancel my subscription or issue a refund?</summary><p>No. We cannot access user accounts, cancel subscriptions or issue refunds. Please use the relevant app, app store, bank or payment provider's official process.</p></details>
+      <details><summary>What should I do if money was deducted?</summary><p>Check the transaction in your bank, UPI app or app-store payment history. Contact the relevant app and payment provider through their official support channels. Do not publish transaction IDs or personal banking information on this website.</p></details>
+      <details><summary>Will this service ask for my OTP or UPI PIN?</summary><p>No. Never share OTPs, UPI PINs, passwords, card security codes or remote-access permissions with anyone.</p></details>
+      <details><summary>Can you guarantee account recovery or a refund?</summary><p>No. Decisions are made by the relevant app, bank or payment provider. This website provides general educational information only and cannot guarantee an outcome.</p></details>
+      <details><summary>Are the app names and logos owned by this website?</summary><p>No. All brand names and trademarks belong to their respective owners. Names are mentioned only to identify the apps discussed. This website does not claim ownership or official status.</p></details>
+      <details><summary>How can I contact the official app support team?</summary><p>Open the relevant app or its official website and look for Help, Support or Contact Us. Check that you are using a genuine provider channel before sharing any account details.</p></details>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact contact-layout">
+        <div class="contact-copy">
+        <h2>Contact Independent Information Service</h2>
+        <p class="intro">For general information about the topics covered on this website, you may call the number below. This phone line is not an official support line for the apps mentioned.</p>
+        <p class="phone">Phone: 7782037122</p>
+        <a class="btn" href="tel:7782037122" aria-label="Call 7782037122">Call 7782037122</a>
+        <p class="small" style="margin-top:16px">Please do not share passwords, OTPs, UPI PINs, card details, account credentials or other sensitive information over the phone.</p>
+        </div>
+        <img class="contact-art" src="images/call-support.webp" alt="Call information service illustration" width="620" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="container policy">
+      <h2>Privacy Policy</h2>
+      <p class="intro">This policy explains the limited information practices for this informational website.</p>
+      <h3>Information you provide</h3>
+      <p>This website does not currently provide a visitor account, registration form or online payment form. If you choose to call the displayed phone number, you choose what information to share during that call. Please do not share passwords, OTPs, UPI PINs or full payment-card details.</p>
+      <h3>Technical information</h3>
+      <p>The website is hosted by a third-party hosting provider. The hosting provider may process technical information such as IP address, browser details and server logs to deliver, secure and maintain the website, according to its own policies and applicable law.</p>
+      <h3>Cookies and third-party services</h3>
+      <p>This page does not intentionally set advertising or analytics cookies. Hosting infrastructure, browser features or any third-party service added in the future may process technical data under their own terms. This policy should be updated if analytics, advertising tags, forms or other data-collection tools are added.</p>
+      <h3>Children and sensitive information</h3>
+      <p>Do not submit sensitive personal, financial or account information through this website. We do not ask visitors to provide OTPs, passwords, UPI PINs or card security codes.</p>
+      <h3>Policy updates</h3>
+      <p>This policy may be updated when the website's features or data practices change. Please review this page periodically.</p>
+    </div>
+  </section>
+
+  <section id="terms">
+    <div class="container policy">
+      <h2>Terms & Conditions</h2>
+      <p class="intro">By using this website, you agree to use its information responsibly and understand the limitations below.</p>
+      <h3>Informational purpose</h3>
+      <p>All content is provided for general educational and informational purposes. It is not official app support, financial advice, legal advice or a promise that a particular process will produce a specific result.</p>
+      <h3>Accuracy and changes</h3>
+      <p>Apps may change their features, prices, policies and support procedures without notice. Verify current information with the relevant provider before making account, subscription or payment decisions.</p>
+      <h3>External services</h3>
+      <p>References to third-party apps and providers are for identification only. We do not control their services, websites, decisions or availability.</p>
+      <h3>Permitted use</h3>
+      <p>You agree not to misuse this website, interfere with its operation or use its content to mislead others.</p>
+      <h3>Limitation</h3>
+      <p>To the extent permitted by applicable law, this website is provided without guarantees of uninterrupted availability, completeness or suitability for a particular purpose.</p>
+    </div>
+  </section>
+
+  <section id="disclaimer">
+    <div class="container policy">
+      <h2>Disclaimer & Trademark Notice</h2>
+      <p>This website is an independent information service. It is not affiliated with, endorsed by, sponsored by, owned by or operated by Kuku FM, Kuku TV, Story TV, STAGE, Seekho or their parent companies, developers or respective owners.</p>
+      <p>All third-party names, logos and trademarks are the property of their respective owners. Their names are used only to identify the services discussed. No official relationship or authorization is claimed.</p>
+      <p>We do not provide official customer support, access user accounts, process payments, issue refunds, cancel subscriptions or guarantee account recovery. Visitors should contact the relevant provider for account-specific assistance.</p>
+    </div>
+  </section>
+
+  <section id="copyright">
+    <div class="container policy">
+      <h2>Copyright Information</h2>
+      <p>Website text and design are provided for this independent information service. Third-party names and trademarks remain the property of their respective owners. If you believe material on this website infringes your rights, contact us using the phone number above and identify the material and your concern. Do not submit passwords or sensitive financial information.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>Independent Information Service</strong>
+    <div class="footer-links">
+      <a href="#about">About</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms & Conditions</a><a href="#disclaimer">Disclaimer</a><a href="#copyright">Copyright</a><a href="#contact">Contact</a>
+    </div>
+    <p class="small">Independent educational information only. Not official customer support for any third-party app.</p>
+    <p class="updated">Content review date: December 2026</p>
+    <p>© 2026 Independent Information Service. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
